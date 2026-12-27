@@ -17,7 +17,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | --- | --- | --- |
 | 0 | Scratch | Starting from Scratch |
 | 1 | C | Hello, World, Hello, It's Me, Mario (Less), Cash |
-| 2 | Arrays | Scrabble, Readability |
+| 2 | Arrays | Scrabble, Readability, Caesar |
 | 3 | Algorithms | |
 | 4 | Memory | Volume |
 | 5 | Data Structures | |
@@ -49,6 +49,8 @@ CS-50x/
             scrabble.c
         readability/
             readability.c
+        caesar/
+            caesar.c
     week-3/
     week-4/
         volume/
