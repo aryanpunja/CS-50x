@@ -1,3 +1,5 @@
+![CS50x, Harvard University](assets/banner.svg)
+
 # CS50x Notes and Solutions
 
 My coursework for Harvard's CS50x: problem set solutions and study notes, organized by week.
@@ -29,6 +31,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 CS-50x/
     README.md
     assets/
+        banner.svg
         progress.svg
     week-6/
         cash/
