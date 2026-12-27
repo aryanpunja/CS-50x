@@ -19,7 +19,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | 1 | C | Hello, World, Hello, It's Me, Mario (Less), Cash |
 | 2 | Arrays | Scrabble, Readability |
 | 3 | Algorithms | |
-| 4 | Memory | |
+| 4 | Memory | Volume |
 | 5 | Data Structures | |
 | 6 | Python | Cash, DNA |
 | 7 | SQL | |
@@ -51,6 +51,8 @@ CS-50x/
             readability.c
     week-3/
     week-4/
+        volume/
+            volume.c
     week-5/
     week-6/
         cash/
