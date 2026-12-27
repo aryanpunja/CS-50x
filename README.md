@@ -9,7 +9,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 
 ## Progress
 
-![Course progress: 20%](assets/progress.svg)
+![Course progress: 70%](assets/progress.svg)
 
 ## Contents
 
@@ -21,7 +21,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | 3 | Algorithms | Sort, Plurality, Runoff |
 | 4 | Memory | Volume, Filter (Less), Recover |
 | 5 | Data Structures | Inheritance, Speller |
-| 6 | Python | Hello, Mario (Less), Cash, DNA |
+| 6 | Python | Hello, Mario (Less), Cash, Readability, DNA |
 | 7 | SQL | |
 | 8 | HTML, CSS, JavaScript | |
 | 9 | Flask | |
@@ -78,6 +78,8 @@ CS-50x/
             mario.py
         cash/
             cash.py
+        readability/
+            readability.py
         dna/
             dna.py
     week-7/
