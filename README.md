@@ -20,7 +20,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | 2 | Arrays | Scrabble, Readability, Caesar |
 | 3 | Algorithms | Sort, Plurality, Runoff |
 | 4 | Memory | Volume, Filter (Less), Recover |
-| 5 | Data Structures | |
+| 5 | Data Structures | Inheritance |
 | 6 | Python | Hello, Cash, DNA |
 | 7 | SQL | |
 | 8 | HTML, CSS, JavaScript | |
@@ -66,6 +66,8 @@ CS-50x/
         recover/
             recover.c
     week-5/
+        inheritance/
+            inheritance.c
     week-6/
         hello/
             hello.py
