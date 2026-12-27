@@ -16,7 +16,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | Week | Topic | Problems |
 | --- | --- | --- |
 | 0 | Scratch | Starting from Scratch |
-| 1 | C | Hello, World, Hello, It's Me, Mario (Less) |
+| 1 | C | Hello, World, Hello, It's Me, Mario (Less), Cash |
 | 2 | Arrays | |
 | 3 | Algorithms | |
 | 4 | Memory | |
@@ -42,6 +42,8 @@ CS-50x/
             hello.c
         mario-less/
             mario.c
+        cash/
+            cash.c
     week-2/
     week-3/
     week-4/
