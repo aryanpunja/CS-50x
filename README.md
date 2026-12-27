@@ -1,4 +1,5 @@
-![CS50x, Harvard University](assets/banner.svg)
+<img width="453" height="441" alt="image" src="https://github.com/user-attachments/assets/0943ca34-32b2-4a71-a3f4-2723688967f4" />
+
 
 # CS50x Notes and Solutions
 
