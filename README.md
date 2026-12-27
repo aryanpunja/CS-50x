@@ -4,23 +4,37 @@ My coursework for Harvard's CS50x: problem set solutions and study notes, organi
 
 This repository is a public record of my own work. It is not meant to be copied, in line with CS50's academic honesty policy.
 
+## Progress
+
+![Course progress: 64%](assets/progress.svg)
+
 ## Contents
 
 | Week | Topic | Problems |
-| ---- | ----- | -------- |
-| 6 | Python | Cash |
-| 6 | Python | DNA |
-
-New weeks and problems are added as I finish them.
+| --- | --- | --- |
+| 0 | Scratch | Starting from Scratch |
+| 1 | C | Hello, Me, Mario (Less), Cash |
+| 2 | Arrays | Scrabble, Readability, Caesar |
+| 3 | Algorithms | Sort, Plurality, Runoff |
+| 4 | Memory | Volume, Filter (Less), Recover |
+| 5 | Data Structures | Inheritance, Speller |
+| 6 | Python | Hello, Mario (Less), Cash, Readability, DNA |
+| 7 | SQL | |
+| 8 | HTML, CSS, JavaScript | |
+| 9 | Flask | |
 
 ## Structure
 
 ```
-CS-50-Notes-/
+CS-50x/
     README.md
+    assets/
+        progress.svg
     week-6/
         cash/
             cash.py
+        dna/
+            dna.py
 ```
 
 Each problem has its own folder inside its week. Folder and file names are lowercase, with hyphens instead of spaces.
@@ -35,16 +49,15 @@ python3 week-6/cash/cash.py
 
 ## Conventions
 
-- Python 3, four-space indentation, descriptive variable names.
-- Each solution is tested against the problem specification before it is committed.
-- Commit messages follow one pattern: `Add Week N Problem solution`.
+- Four-space indentation, descriptive variable names.
+- Commit messages follow one pattern: Add Week N Problem solution.
 
 ## Tools
 
-- Python 3
+- C, Python
 - VS Code in GitHub Codespaces
 - check50 for CS50's automated checks
 
 ## Course
 
-CS50x: Introduction to Computer Science, Harvard University. https://cs50.harvard.edu/x/
+CS50x: CS50's Introduction to Computer Science, Harvard University. https://cs50.harvard.edu/x/
