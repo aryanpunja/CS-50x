@@ -18,7 +18,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | 0 | Scratch | Starting from Scratch |
 | 1 | C | Hello, World, Hello, It's Me, Mario (Less), Cash |
 | 2 | Arrays | Scrabble, Readability, Caesar |
-| 3 | Algorithms | |
+| 3 | Algorithms | Sort |
 | 4 | Memory | Volume |
 | 5 | Data Structures | |
 | 6 | Python | Hello, Cash, DNA |
@@ -52,6 +52,8 @@ CS-50x/
         caesar/
             caesar.c
     week-3/
+        sort/
+            answers.txt
     week-4/
         volume/
             volume.c

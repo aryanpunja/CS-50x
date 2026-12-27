@@ -1,0 +1,22 @@
+sort1 uses: Bubble Sort
+
+How do you know?: Difference between the timmings of the best and the worse case scenarios
+
+sort2 uses: Merge Sort
+
+How do you know?: Takes the least amount of time with both the cases taking the same order of time
+
+sort3 uses: Selection sort
+
+How do you know?: Both cases take the same order of time 
+
+//NOTES
+SORT 1
+random:0.252s
+sorted:0.064
+SORT 2
+random:0.070
+sorted:0.072
+SORT 3
+random:0.138
+sorted:0.135
