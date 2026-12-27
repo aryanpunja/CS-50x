@@ -19,7 +19,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | 1 | C | Hello, World, Hello, It's Me, Mario (Less), Cash |
 | 2 | Arrays | Scrabble, Readability, Caesar |
 | 3 | Algorithms | Sort, Plurality, Runoff |
-| 4 | Memory | Volume, Filter (Less) |
+| 4 | Memory | Volume, Filter (Less), Recover |
 | 5 | Data Structures | |
 | 6 | Python | Hello, Cash, DNA |
 | 7 | SQL | |
@@ -63,6 +63,8 @@ CS-50x/
             volume.c
         filter-less/
             helpers.c
+        recover/
+            recover.c
     week-5/
     week-6/
         hello/
