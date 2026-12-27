@@ -17,7 +17,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | --- | --- | --- |
 | 0 | Scratch | Starting from Scratch |
 | 1 | C | Hello, World, Hello, It's Me, Mario (Less), Cash |
-| 2 | Arrays | |
+| 2 | Arrays | Scrabble |
 | 3 | Algorithms | |
 | 4 | Memory | |
 | 5 | Data Structures | |
@@ -45,6 +45,8 @@ CS-50x/
         cash/
             cash.c
     week-2/
+        scrabble/
+            scrabble.c
     week-3/
     week-4/
     week-5/
