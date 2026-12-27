@@ -21,7 +21,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | 3 | Algorithms | |
 | 4 | Memory | Volume |
 | 5 | Data Structures | |
-| 6 | Python | Cash, DNA |
+| 6 | Python | Hello, Cash, DNA |
 | 7 | SQL | |
 | 8 | HTML, CSS, JavaScript | |
 | 9 | Flask | |
@@ -55,6 +55,8 @@ CS-50x/
             volume.c
     week-5/
     week-6/
+        hello/
+            hello.py
         cash/
             cash.py
         dna/
