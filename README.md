@@ -1,4 +1,4 @@
-<img width="362" height="212" alt="image" src="https://github.com/user-attachments/assets/8e71fe40-d6b4-4f7c-8576-7de421da01b5" /> <img width="362" height="212" alt="image" src="https://github.com/user-attachments/assets/13f8b562-b47f-497a-8484-9bb2a9592d31" />
+<img width="362" height="212" alt="image" src="https://github.com/user-attachments/assets/8e71fe40-d6b4-4f7c-8576-7de421da01b5" />           <img width="362" height="212" alt="image" src="https://github.com/user-attachments/assets/13f8b562-b47f-497a-8484-9bb2a9592d31" />
 
 
 # CS50x Notes and Solutions
