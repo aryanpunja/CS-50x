@@ -1,6 +1,2 @@
-#Ask user name as input
-name = input("What's your name? ")
-
-#Say hello to user
-print("hello,",name)
-
+name = input("Name: ")
+print(f"hello, {name}")
