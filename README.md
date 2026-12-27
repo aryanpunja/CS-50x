@@ -9,19 +9,19 @@ This repository is a public record of my own work. It is not meant to be copied,
 
 ## Progress
 
-![Course progress: 64%](assets/progress.svg)
+![Course progress: 20%](assets/progress.svg)
 
 ## Contents
 
 | Week | Topic | Problems |
 | --- | --- | --- |
 | 0 | Scratch | Starting from Scratch |
-| 1 | C | Hello, Me, Mario (Less), Cash |
-| 2 | Arrays | Scrabble, Readability, Caesar |
-| 3 | Algorithms | Sort, Plurality, Runoff |
-| 4 | Memory | Volume, Filter (Less), Recover |
-| 5 | Data Structures | Inheritance, Speller |
-| 6 | Python | Hello, Mario (Less), Cash, Readability, DNA |
+| 1 | C | Hello, World |
+| 2 | Arrays | |
+| 3 | Algorithms | |
+| 4 | Memory | |
+| 5 | Data Structures | |
+| 6 | Python | Cash, DNA |
 | 7 | SQL | |
 | 8 | HTML, CSS, JavaScript | |
 | 9 | Flask | |
@@ -34,16 +34,34 @@ CS-50x/
     assets/
         banner.svg
         progress.svg
+    week-0/
+    week-1/
+        hello-world/
+            hello.c
+    week-2/
+    week-3/
+    week-4/
+    week-5/
     week-6/
         cash/
             cash.py
         dna/
             dna.py
+    week-7/
+    week-8/
+    week-9/
 ```
 
 Each problem has its own folder inside its week. Folder and file names are lowercase, with hyphens instead of spaces.
 
 ## Running a solution
+
+C solutions build with the CS50 library from the repository root:
+
+```
+gcc week-1/cash/cash.c -o cash -lcs50 -lm
+./cash
+```
 
 Python solutions run from the repository root:
 
